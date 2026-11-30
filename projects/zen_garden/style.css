@@ -92,7 +92,8 @@ a:hover{
 ul{
     display:flex;
     list-style-type:none;
-    padding:10px;
+    padding:20px;
+    margin:10px;
     justify-content: space-around;
 }
 .card-list{
@@ -101,7 +102,10 @@ ul{
     grid-template-columns:50% 50%;
     grid-template-columns:335 33% 33%;
 }
-.news img{
-    width:300px;
+#news img{
+    width:500px;
     height:auto;
+}
+.quick-link-list img{
+  margin:20px;
 }
