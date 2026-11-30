@@ -10,6 +10,12 @@ body{
 	background: #a2a8d3;
     }
    body{
+     background-image:
+     url(images/HollowTree.jpg);
+     background-repeat: no-repeat;
+     background-position: 50% 50%;
+     background-size: 300px;
+     /*credit to Sb2s3 at https://en.wikipedia.org/wiki/Tree_hollow#/media/File:Ancient_plane_tree_in_Baden,_Austria.JPG*/
       background-image: 
         url(images/jack-o-lantern.jpg),
          url(images/jack-o-lantern.jpg),
@@ -105,6 +111,7 @@ ul{
 #news img{
     width:500px;
     height:auto;
+    margin:20px;
 }
 .quick-link-list img{
   margin:20px;
