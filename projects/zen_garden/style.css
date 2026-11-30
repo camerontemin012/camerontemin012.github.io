@@ -101,7 +101,7 @@ ul{
     grid-template-columns:50% 50%;
     grid-template-columns:335 33% 33%;
 }
-img{
+.news img{
     width:300px;
     height:auto;
 }
