@@ -75,7 +75,6 @@ url(images/jack-o-lantern.jpg);
 footer{
 	background: #38598b;
 }
-
 #disclaimer{
     display:block;
     background-color:white;
@@ -83,6 +82,10 @@ footer{
     font-size: 20px;
     font-weight:bold;
     background: #e7eaf6;
+}
+#utility-nav a{
+  padding-left:10vh;
+  padding-right:10vh;
 }
 a:hover{
     color: red;
@@ -97,6 +100,7 @@ a:hover{
 }
 ul{
     display:flex;
+    flex-wrap:wrap;
     list-style-type:none;
     padding:20px;
     margin:10px;
@@ -106,13 +110,30 @@ ul{
     display:grid;
     gap:10px;
     grid-template-columns:50% 50%;
-    grid-template-columns:335 33% 33%;
+    grid-template-rows:33% 33% 33%;
 }
-#news img{
-    width:500px;
+#news .card-list  img{
+    width:75%;
     height:auto;
     margin:20px;
 }
 .quick-link-list img{
   margin:20px;
+  height:100px;
+  width:auto;
+}
+.quick-link-list{
+  flex-wrap:wrap;
+  align-items:center;
+}
+@media(max-width:600px){
+#logo img{
+  width:100vw;
+}
+}
+#site-footer{
+  color:white;
+}
+#site-footer a{
+  color:white;
 }
